@@ -2,7 +2,6 @@
 
 **Computational Biology Assignment**  
 **Topic:** Hidden Markov Models and the Viterbi Algorithm  
-**Student:** Chirag | Roll No: 24114027
 
 ---
 
